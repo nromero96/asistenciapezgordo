@@ -1,0 +1,8 @@
+RewriteEngine On
+RewriteRule (^|/)\.git(?:/|$) - [F,NC]
+<FilesMatch "(?i)^(?:\.env(?:\..*)?|\.user\.ini|php\.ini|.*\.(?:sql|dump|sqlite3?|db|log|bak)(?:\..*)?)$">
+    Require all denied
+</FilesMatch>
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [L]

@@ -1,0 +1,12 @@
+{
+    "name": "pezgordo/asistencia",
+    "type": "project",
+    "require": {
+        "php": "^8.2",
+        "ext-mysqli": "*",
+        "phpoffice/phpspreadsheet": "^5.0"
+    },
+    "config": {
+        "vendor-dir": "application/vendor"
+    }
+}

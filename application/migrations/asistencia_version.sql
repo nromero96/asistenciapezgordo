@@ -1,0 +1,3 @@
+ALTER TABLE asistentes
+    ADD COLUMN version_asistencia INT UNSIGNED NOT NULL DEFAULT 0,
+    ALGORITHM=INSTANT;
